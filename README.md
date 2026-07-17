@@ -46,7 +46,7 @@ Y = A · B
 
 ### Waveform 
 
-<img width="877" height="172" alt="Image" src="https://github.com/user-attachments/assets/4dd86968-78fa-4878-8822-404c52d7fc59" />
+<img width="877" height="172" alt="Image" src="https://github.com/user-attachments/assets/96357022-acf8-434d-9a4d-2501b4dc80ff" />
 
 ---
 
@@ -75,7 +75,7 @@ Y = A + B
 
 ### Waveform
 
-<img width="877" height="177" alt="Image" src="https://github.com/user-attachments/assets/cd02dc13-d908-4709-9dd9-9b5bbf011df8" />
+<img width="877" height="177" alt="Image" src="https://github.com/user-attachments/assets/ce36a438-78ec-47bf-ad41-dbd6490d4b4a" />
 
 ---
 
@@ -104,7 +104,7 @@ Y = (A · B)'
 
 ### Waveform
 
-<img width="877" height="187" alt="Image" src="https://github.com/user-attachments/assets/5ad67f27-2f21-492f-88e1-8f922a230e13" />
+<img width="877" height="187" alt="Image" src="https://github.com/user-attachments/assets/68cb8287-6fae-4699-86eb-74a6a34ec052" />
 
 ---
 
@@ -133,7 +133,7 @@ Y = (A + B)'
 
 ### Waveform
 
-<img width="873" height="175" alt="Image" src="https://github.com/user-attachments/assets/22d9dd74-1431-4ac1-8965-fdc5a5073550" />
+<img width="873" height="175" alt="Image" src="https://github.com/user-attachments/assets/4223eba0-f8ff-4167-9270-15815e7b1c49" />
 
 ---
 
@@ -163,7 +163,7 @@ Y = A ⊕ B
 
 ### Waveform
 
-<img width="870" height="176" alt="Image" src="https://github.com/user-attachments/assets/e5b91f91-3502-4a7a-99aa-57453c4e86a3" />
+<img width="870" height="176" alt="Image" src="https://github.com/user-attachments/assets/732bb206-b55e-4696-8c27-6440874edb98" />
 
 ---
 
@@ -192,7 +192,8 @@ Y = (A ⊕ B)'
 
 ### Waveform
 
-<img width="877" height="177" alt="Image" src="https://github.com/user-attachments/assets/b672ef71-5b6b-4731-91e0-25fc44b200c1" />
+<img width="877" height="177" alt="Image" src="https://github.com/user-attachments/assets/57e3a9a9-1648-4097-908b-3e4d6ae6d026" />
+
 
 ---
 
